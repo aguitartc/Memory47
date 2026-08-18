@@ -6,6 +6,10 @@ import LoginView from '@/views/LoginView.vue'
 import DashboardView from '@/views/DashboardView.vue'
 import WorkspacesView from '@/views/WorkspacesView.vue'
 import InventoryView from '@/views/InventoryView.vue'
+import LocationsView from '@/views/LocationsView.vue'
+import ItemDetailView from '@/views/ItemDetailView.vue'
+import QRScanView from '@/views/QRScanView.vue'
+import SearchView from '@/views/SearchView.vue'
 
 const router = createRouter({
   history: createWebHistory(),
@@ -45,6 +49,26 @@ const router = createRouter({
           path: 'inventory',
           name: 'Inventory',
           component: InventoryView,
+        },
+        {
+          path: 'inventory/:id',
+          name: 'ItemDetail',
+          component: ItemDetailView,
+        },
+        {
+          path: 'locations',
+          name: 'Locations',
+          component: LocationsView,
+        },
+        {
+          path: 'qr-scan',
+          name: 'QRScan',
+          component: QRScanView,
+        },
+        {
+          path: 'search',
+          name: 'Search',
+          component: SearchView,
         },
       ],
     },

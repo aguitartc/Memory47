@@ -29,6 +29,27 @@
               >
                 Inventari
               </router-link>
+              <router-link
+                to="/locations"
+                class="border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium"
+                active-class="border-indigo-500 text-gray-900"
+              >
+                Ubicacions
+              </router-link>
+              <router-link
+                to="/qr-scan"
+                class="border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium"
+                active-class="border-indigo-500 text-gray-900"
+              >
+                Lectura QR
+              </router-link>
+              <router-link
+                to="/search"
+                class="border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium"
+                active-class="border-indigo-500 text-gray-900"
+              >
+                Cerca
+              </router-link>
             </div>
           </div>
           <div class="hidden sm:ml-6 sm:flex sm:items-center space-x-4">
