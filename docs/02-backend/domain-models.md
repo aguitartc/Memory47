@@ -1,3 +1,8 @@
+# Model de Dades i Persistència (PostgreSQL 16)
+
+Tota la capa de persistència de Memory47 s'executa sobre PostgreSQL 16[cite: 1]. 
+Queda absolutament prohibit l'ús de SQLite, fins i tot en entorns de desenvolupament local, per garantir la compatibilitat amb cerques complexes i CTEs jeràrquiques[cite: 1].
+
 ## 4. Funcionalidades principales
 
 La aplicación debe contemplar las siguientes capacidades.

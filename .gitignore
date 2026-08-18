@@ -20,3 +20,7 @@ dist/
 
 # Base de datos local
 *.sqlite3
+
+venv/
+tutorial-env/
+__pycache__/
