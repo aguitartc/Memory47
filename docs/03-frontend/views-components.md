@@ -56,4 +56,11 @@ Propón componentes reutilizables para:
 - Gestión de errores.
 - Indicadores de carga.
 
+## 11. InfoRmación en las tablas
+- han de apaReceR los campos de los objetos listados
+
+## 12. Vistas alta o modificación objetos
+- han de podeRse modificaR todos los campos modificables de los objetos
+
+
 Relaciona cada componente con los componentes de Element Plus más adecuados, sin escribir código.
